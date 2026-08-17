@@ -222,19 +222,12 @@ python main.py
 
 ---
 
-# 📄 License
-
-This project is intended for educational and research purposes.
-
-You can add the **MIT License** if you want to make the project openly reusable.
-
----
 
 # 👨‍💻 Author
 
-**Your Name**
+**Asiful Alam Sami**
 
-GitHub: `https://github.com/YOUR_USERNAME`
+GitHub: `https://github.com/shadows12-star`
 
 ---
 
